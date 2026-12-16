@@ -9,11 +9,16 @@ function Home() {
   return (
     <>
       <Carrossel />
-
-      <Row>
-        <Col><Cards titulo="fiugw8riuo" texto="3u8 rhfcio uenfcf" /></Col>
-        <Col><Cards titulo="rsthndg" texto="zfmzzznxfx" /></Col>
-        <Col><Cards titulo="fxm" texto="Tgmtxd,uk,k" /></Col>
+      <Row className="mt-4 g-3">
+        <Col md={4}>
+          <Cards/>
+        </Col>
+        <Col md={4}>
+          <Cards/>
+        </Col>
+        <Col md={4}>
+          <Cards/>
+        </Col>
       </Row>
     </>
   );
